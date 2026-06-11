@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Student Management System</h1>
+
+    <input type="text" id="name" placeholder="Enter Name">
+    <input type="number" id="marks" placeholder="Enter Marks">
+    <input type="text" id="course" placeholder="Enter Course">
+
+    <button onclick="addStudent()">Add Student</button>
+    <button onclick="showAbove50()">Filter Above 50</button>
+    <button onclick="showBelow40()">Filter Below 40</button>
+    <button onclick="showStudents()">Show All</button>
+
+    <h2>Student List</h2>
+    <div id="studentList"></div>
+
+    <h2>Statistics</h2>
+    <div id="stats"></div>
+
+    <script src="code.js"></script>
+
+</body>
+</html>
